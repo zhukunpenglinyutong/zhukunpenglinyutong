@@ -9,7 +9,7 @@
 <p>
 <picture>
   <source media="(max-width: 620px)" srcset="assets/activity-mobile.svg">
-  <img width="100%" align="top" src="assets/activity.svg" alt="Daily activity over the past year, 2025-12-26 to 2026-12-25. 4,134 commits, 1,388 PRs merged, 507 issue replies.">
+  <img width="100%" align="top" src="assets/activity.svg" alt="Daily activity over the past year, 2025-12-26 to 2026-12-25. 4,135 commits, 1,388 PRs merged, 507 issue replies.">
 </picture>
 </p>
 
@@ -31,7 +31,7 @@ Profile design inspired by [@canisminor1990’s GitHub profile](https://github.c
 </picture></a>
 <a href="https://github.com/zhukunpenglinyutong/jetbrains-cc-gui"><picture>
   <source media="(max-width: 620px)" srcset="assets/jetbrains-cc-gui-mobile.svg">
-  <img width="100%" align="top" src="assets/jetbrains-cc-gui.svg" alt="jetbrains-cc-gui · 8,091 stars. Use Claude Code and Codex in JetBrains IDEs.">
+  <img width="100%" align="top" src="assets/jetbrains-cc-gui.svg" alt="jetbrains-cc-gui · 8,092 stars. Use Claude Code and Codex in JetBrains IDEs.">
 </picture></a>
 <a href="https://github.com/zhukunpenglinyutong/desktop-cc-gui"><picture>
   <source media="(max-width: 620px)" srcset="assets/desktop-cc-gui-mobile.svg">
