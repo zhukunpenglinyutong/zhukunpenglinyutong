@@ -9,7 +9,7 @@
 <p>
 <picture>
   <source media="(max-width: 620px)" srcset="assets/activity-mobile.svg">
-  <img width="100%" align="top" src="assets/activity.svg" alt="Daily activity over the past year, 2025-12-26 to 2026-12-25. 4,136 commits, 1,388 PRs merged, 507 issue replies.">
+  <img width="100%" align="top" src="assets/activity.svg" alt="Daily activity over the past year, 2025-12-26 to 2026-12-25. 4,137 commits, 1,388 PRs merged, 510 issue replies.">
 </picture>
 </p>
 
@@ -31,15 +31,15 @@ Profile design inspired by [@canisminor1990’s GitHub profile](https://github.c
 </picture></a>
 <a href="https://github.com/zhukunpenglinyutong/jetbrains-cc-gui"><picture>
   <source media="(max-width: 620px)" srcset="assets/jetbrains-cc-gui-mobile.svg">
-  <img width="100%" align="top" src="assets/jetbrains-cc-gui.svg" alt="jetbrains-cc-gui · 8,092 stars. Use Claude Code and Codex in JetBrains IDEs.">
+  <img width="100%" align="top" src="assets/jetbrains-cc-gui.svg" alt="jetbrains-cc-gui · 8,100 stars. Use Claude Code and Codex in JetBrains IDEs.">
 </picture></a>
 <a href="https://github.com/zhukunpenglinyutong/desktop-cc-gui"><picture>
   <source media="(max-width: 620px)" srcset="assets/desktop-cc-gui-mobile.svg">
-  <img width="100%" align="top" src="assets/desktop-cc-gui.svg" alt="desktop-cc-gui · 4,681 stars. Manage AI coding sessions and review code changes.">
+  <img width="100%" align="top" src="assets/desktop-cc-gui.svg" alt="desktop-cc-gui · 4,682 stars. Manage AI coding sessions and review code changes.">
 </picture></a>
 <a href="https://github.com/zhukunpenglinyutong/new-bot"><picture>
   <source media="(max-width: 620px)" srcset="assets/new-bot-mobile.svg">
-  <img width="100%" align="top" src="assets/new-bot.svg" alt="New Bot · 125 stars. Run background tasks with a team of AI assistants.">
+  <img width="100%" align="top" src="assets/new-bot.svg" alt="New Bot · 127 stars. Run background tasks with a team of AI assistants.">
 </picture></a>
 </p>
 <!-- profile:end -->

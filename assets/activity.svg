@@ -13,7 +13,7 @@ svg{fill:#f0f3f6}.body{fill:#d4dbe3}.muted{fill:#acb6c1}.line{stroke:#acb6c1;str
 <text class="muted" x="799" y="21" font-size="13" font-weight="400" text-anchor="end">Past year · Dec 25, 2026</text>
 <g class="commits" transform="translate(1 71) scale(0.7083)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M2 12h5m10 0h5"/></g>
 <text class="body" x="23" y="84" font-size="14" font-weight="400" text-anchor="start">Commits</text>
-<text class="count" x="173" y="85" font-size="18" font-weight="650" text-anchor="end">4,136</text>
+<text class="count" x="173" y="85" font-size="18" font-weight="650" text-anchor="end">4,137</text>
 <rect class="r0l2" x="195.00" y="85.6" width="8.5" height="8.5" rx="2"/>
 <rect class="r0l1" x="195.00" y="96.0" width="8.5" height="8.5" rx="2"/>
 <rect class="r0l1" x="195.00" y="106.4" width="8.5" height="8.5" rx="2"/>
@@ -378,7 +378,7 @@ svg{fill:#f0f3f6}.body{fill:#d4dbe3}.muted{fill:#acb6c1}.line{stroke:#acb6c1;str
 <rect class="r0l4" x="788.58" y="54.4" width="8.5" height="8.5" rx="2"/>
 <rect class="r0l1" x="788.58" y="64.8" width="8.5" height="8.5" rx="2"/>
 <rect class="r0l2" x="788.58" y="75.2" width="8.5" height="8.5" rx="2"/>
-<rect class="r0l1" x="788.58" y="85.6" width="8.5" height="8.5" rx="2"/>
+<rect class="r0l2" x="788.58" y="85.6" width="8.5" height="8.5" rx="2"/>
 <g class="prs" transform="translate(1 153) scale(0.7083)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="15" r="2.5"/><path d="M6 7.5v9M6 7.5C6 13 10 15 15.5 15"/></g>
 <text class="body" x="23" y="166" font-size="14" font-weight="400" text-anchor="start">PRs merged</text>
 <text class="count" x="173" y="167" font-size="18" font-weight="650" text-anchor="end">1,388</text>
@@ -749,7 +749,7 @@ svg{fill:#f0f3f6}.body{fill:#d4dbe3}.muted{fill:#acb6c1}.line{stroke:#acb6c1;str
 <rect class="empty" x="788.58" y="167.6" width="8.5" height="8.5" rx="2"/>
 <g class="issues" transform="translate(1 235) scale(0.7083)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 11.5a9 9 0 0 1-13.4 7.86L3 20.8l1.45-4.5A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></g>
 <text class="body" x="23" y="248" font-size="14" font-weight="400" text-anchor="start">Issue replies</text>
-<text class="count" x="173" y="249" font-size="18" font-weight="650" text-anchor="end">507</text>
+<text class="count" x="173" y="249" font-size="18" font-weight="650" text-anchor="end">510</text>
 <rect class="r2l1" x="195.00" y="249.6" width="8.5" height="8.5" rx="2"/>
 <rect class="empty" x="195.00" y="260.0" width="8.5" height="8.5" rx="2"/>
 <rect class="r2l1" x="195.00" y="270.4" width="8.5" height="8.5" rx="2"/>
@@ -1114,7 +1114,7 @@ svg{fill:#f0f3f6}.body{fill:#d4dbe3}.muted{fill:#acb6c1}.line{stroke:#acb6c1;str
 <rect class="r2l2" x="788.58" y="218.4" width="8.5" height="8.5" rx="2"/>
 <rect class="r2l2" x="788.58" y="228.8" width="8.5" height="8.5" rx="2"/>
 <rect class="r2l6" x="788.58" y="239.2" width="8.5" height="8.5" rx="2"/>
-<rect class="r2l2" x="788.58" y="249.6" width="8.5" height="8.5" rx="2"/>
+<rect class="r2l4" x="788.58" y="249.6" width="8.5" height="8.5" rx="2"/>
 <text class="muted" x="206" y="299" font-size="12" font-weight="400" text-anchor="start">Jan</text>
 <text class="muted" x="252" y="299" font-size="12" font-weight="400" text-anchor="start">Feb</text>
 <text class="muted" x="298" y="299" font-size="12" font-weight="400" text-anchor="start">Mar</text>
