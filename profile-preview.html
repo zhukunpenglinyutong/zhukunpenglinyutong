@@ -71,7 +71,7 @@
     .page {
       width: min(800px, 100% - 80px);
       margin: 0 auto;
-      padding: 42px 0 20px;
+      padding: 30px 0 18px;
     }
     .intro, .section-heading, .picker, .all, .stars {
       display: flex;
@@ -81,21 +81,21 @@
     .intro {
       gap: 20px;
       border-bottom: 1px solid var(--line);
-      padding: 0 0 27px;
+      padding: 0 0 20px;
     }
     h1 {
-      font-size: 36px;
+      font-size: 28px;
       letter-spacing: -.025em;
       line-height: 1.35;
       font-weight: 720;
     }
-    .intro p { color: var(--body); margin: 8px 0 0; max-width: 46ch; text-wrap: balance; }
+    .intro p { color: var(--body); margin: 8px 0 0; font-size: 15px; text-wrap: balance; }
     .blog {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       font-size: 14px;
-      margin-top: 12px;
+      margin-top: 9px;
       color: var(--muted);
     }
     .blog span { color: var(--ink); font-weight: 550; }
@@ -109,11 +109,11 @@
       font-size: 14px;
     }
     .external { width: 15px; height: 15px; transition: transform .17s ease-out; }
-    .desk { width: 31%; max-width: 248px; height: auto; display: block; }
+    .desk { width: 26%; max-width: 204px; height: auto; display: block; }
     section { position: relative; }
-    .activity { margin: 34px 0; }
+    .activity { margin: 18px 0; }
     .section-heading { min-height: 34px; }
-    h2 { font-size: 21px; font-weight: 660; line-height: 1.4; letter-spacing: -.015em; }
+    h2 { font-size: 18px; font-weight: 660; line-height: 1.4; letter-spacing: -.015em; }
     .activity-title { display: flex; align-items: center; width: 100%; }
     .snapshot {
       color: var(--muted);
@@ -191,12 +191,12 @@
       padding: 7px 0;
     }
     .graph {
-      --row: 82px;
-      --space: 16px;
+      --row: 72px;
+      --space: 10px;
       display: grid;
-      grid-template-columns: 142px minmax(0, 1fr);
+      grid-template-columns: 172px minmax(0, 1fr);
       gap: 22px;
-      margin-top: 22px;
+      margin-top: 12px;
       font-variant-numeric: tabular-nums;
     }
     .metrics, .grid {
@@ -207,21 +207,20 @@
     }
     .metric {
       display: grid;
-      grid-template-columns: auto 1fr;
+      grid-template-columns: auto 1fr auto;
       align-items: center;
-      font-size: 15px;
+      font-size: 14px;
       color: var(--body);
       gap: 6px;
       line-height: 1.25;
       white-space: nowrap;
     }
     .metric strong {
-      grid-column: 1/-1;
-      font-size: 25px;
+      font-size: 18px;
       font-weight: 650;
       color: var(--ink);
     }
-    .metric .icon { width: 19px; height: 19px; stroke-width: 2; }
+    .metric .icon { width: 17px; height: 17px; stroke-width: 2; }
     .metric:nth-child(1) .icon { color: var(--green); }
     .metric:nth-child(2) .icon { color: var(--violet); }
     .metric:nth-child(3) .icon { color: var(--orange); }
@@ -242,13 +241,13 @@
       justify-items: center;
     }
     .tile {
-      width: calc(100% - 2.5px);
-      height: calc(100% - 2.5px);
-      border-radius: 2.5px;
+      width: calc(100% - 3px);
+      height: calc(100% - 2px);
+      border-radius: 2px;
       background: var(--blank);
     }
     .tile.active { outline: 1.5px solid var(--ink); }
-    .date-line { margin-top: 9px; min-height: 34px; }
+    .date-line { margin-top: 6px; min-height: 34px; }
     .axis {
       display: grid;
       grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
@@ -259,14 +258,14 @@
     .axis span { white-space: nowrap; justify-self: start; }
     .hover-date { text-align: center; font-size: 13px; line-height: 20px; font-weight: 580; }
     .all { gap: 4px; min-height: 34px; }
-    ol { list-style: none; padding: 0; margin-top: 6px; }
+    ol { list-style: none; padding: 0; }
     li + li { border-top: 1px solid var(--line); }
     .project {
       display: grid;
-      grid-template-columns: 46px minmax(0, 1fr) auto;
+      grid-template-columns: 38px minmax(0, 1fr) auto;
       align-items: center;
-      gap: 16px;
-      padding: 19px 0;
+      gap: 14px;
+      padding: 12px 0;
       position: relative;
       border-radius: 8px;
     }
@@ -278,17 +277,17 @@
       border-radius: 12px;
       transition: background .16s ease-out;
     }
-    .logo { width: 46px; height: 46px; display: block; }
-    .desktop-logo { width: 54px; height: 54px; margin: -4px; }
+    .logo { width: 38px; height: 38px; display: block; }
+    .desktop-logo { width: 44px; height: 44px; margin: -3px; }
     .project-name {
-      font-size: 17px;
+      font-size: 16px;
       font-weight: 640;
       line-height: 1.5;
       letter-spacing: -.01em;
     }
-    .summary { text-wrap: pretty; display: block; font-size: 14px; color: var(--muted); margin-top: 3px; }
-    .stars { font-size: 15px; font-weight: 520; color: var(--body); gap: 6px; font-variant-numeric: tabular-nums; }
-    .stars .icon { stroke: var(--gold); fill: var(--star-fill); width: 17px; height: 17px; }
+    .summary { text-wrap: pretty; display: block; font-size: 14px; color: var(--muted); margin-top: 1px; }
+    .stars { font-size: 14px; font-weight: 520; color: var(--body); gap: 6px; font-variant-numeric: tabular-nums; }
+    .stars .icon { stroke: var(--gold); fill: var(--star-fill); width: 16px; height: 16px; }
     @media (hover: hover) {
       .project:hover::before, .info-button:hover, .step:enabled:hover, .date-field:hover {
         background: var(--wash);
@@ -298,34 +297,30 @@
       .project:hover .project-name { text-decoration: underline; text-underline-offset: 3px; }
     }
     @media (max-width: 780px) {
-      .page { width: calc(100% - 48px); padding-top: 36px; }
-      .intro { padding-bottom: 28px; }
-      h1 { font-size: 31px; }
-      .intro p { font-size: 15px; }
-      .graph { grid-template-columns: 133px minmax(0, 1fr); gap: 14px; --space: 14px; --row: 70px; }
+      .page { width: calc(100% - 48px); padding-top: 25px; }
+      h1 { font-size: 26px; }
+      .graph { grid-template-columns: 165px minmax(0, 1fr); gap: 14px; --space: 10px; --row: 60px; }
       .tile { border-radius: 2px; width: calc(100% - 2px); height: calc(100% - 2px); }
-      .activity { margin: 30px 0 26px; }
       .snapshot { font-size: 12px; }
     }
     @media (max-width: 620px) {
       .page { width: calc(100% - 40px); padding: 24px 0 12px; }
       .intro { gap: 10px; padding-bottom: 19px; }
-      h1 { font-size: 26px; align-self: end; }
+      h1 { font-size: 23px; }
       .intro p { margin-top: 7px; font-size: 14px; text-wrap: balance; }
       .desk { width: 32%; }
       .section-heading { min-height: 36px; }
-      h2 { font-size: 19px; }
-      .activity { margin: 23px 0 15px; }
-      .graph { --row: clamp(39px, 11.5vw, 72px); --space: 10px; grid-template-columns: 1fr; gap: 16px; margin-top: 19px; }
+      .activity { margin: 16px 0 10px; }
+      .graph { --row: clamp(39px, 11.5vw, 72px); --space: 10px; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
       .metrics { grid-template-rows: auto; grid-template-columns: repeat(3, auto); justify-content: space-between; }
       .metric { display: grid; grid-template-columns: auto 1fr; font-size: 13px; gap: 5px; }
       .metric .icon { width: 16px; height: 16px; }
-      .metric strong { grid-column: 1/-1; font-size: 22px; margin: 0; }
+      .metric strong { grid-column: 1/-1; font-size: 21px; margin: 0; }
       .tile { width: calc(100% - 1.3px); height: calc(100% - 1.3px); border-radius: 1.4px; }
-      .project { gap: 12px; padding: 17px 0; grid-template-columns: 38px auto; }
+      .project { gap: 12px; padding: 13px 0; grid-template-columns: 38px auto; }
       .project-text { display: contents; }
       .project-name { font-size: 16px; grid-column: 2; padding-right: 68px; overflow-wrap: anywhere; }
-      .stars { position: absolute; right: 0; top: 19px; font-size: 13px; gap: 4px; }
+      .stars { position: absolute; right: 0; top: 15px; font-size: 13px; gap: 4px; }
       .stars .icon { width: 15px; height: 15px; }
       .logo { width: 38px; height: 38px; grid-row: 1/3; align-self: start; margin-top: 2px; }
       .desktop-logo { width: 44px; height: 44px; margin: -1px -3px; }
@@ -341,10 +336,9 @@
       .date-field { height: 40px; }
       .info-button { height: 44px; width: 38px; }
       .info { top: 46px; }
-      .graph { margin-top: 15px; }
     }
     @media (max-width: 470px) {
-      h1 { font-size: clamp(19px, 5.6vw, 26px); }
+      h1 { font-size: clamp(19px, 5.6vw, 23px); }
       .blog { font-size: 13px; gap: 5px; margin-top: 9px; }
       .intro p { text-wrap: pretty; }
       .info { font-size: 13px; line-height: 1.6; }

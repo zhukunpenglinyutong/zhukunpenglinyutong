@@ -78,21 +78,20 @@ def image(root, name, x, y, width, height):
 
 def intro(root, mobile):
     if mobile:
-        width, height, y = 360, 149, 121
+        width, height, y = 360, 136, 115
         parts = [
-            text(1, 28, NAME, 23, weight=700),
-            text(1, 56, "An indie developer from China", 14, "body"),
-            text(1, 76, "building things people around", 14, "body"),
-            text(1, 96, "the world can use.", 14, "body"),
-            image(root, "desk", 233, 33, 126, 64),
+            text(1, 25, NAME, 22, weight=700),
+            text(1, 50, "An indie developer from China", 14, "body"),
+            text(1, 70, "building things people around", 14, "body"),
+            text(1, 90, "the world can use.", 14, "body"),
+            image(root, "desk", 239, 32, 120, 60),
         ]
     else:
-        width, height, y = 800, 174, 141
+        width, height, y = 800, 126, 99
         parts = [
-            text(1, 43, NAME, 36, weight=700),
-            text(1, 79, BIO[0], 17, "body"),
-            text(1, 104, BIO[1], 17, "body"),
-            image(root, "desk", 537, 10, 262, 132),
+            text(1, 34, NAME, 28, weight=700),
+            text(1, 67, " ".join(BIO), 15, "body"),
+            image(root, "desk", 595, 2, 204, 103),
         ]
     parts.extend([
         icon(1, y - 13, 16, GLOBE), text(24, y, "Personal blog", 14, "muted"),
@@ -104,29 +103,29 @@ def intro(root, mobile):
 
 def project_heading(mobile):
     width = 360 if mobile else 800
-    return canvas(width, 50, "Featured projects · All projects", [
-        text(1, 35, "Featured projects", 20 if mobile else 22, weight=650),
-        text(width - 22, 34, "All projects", 14, "muted", anchor="end"),
-        icon(width - 16, 21, 16, ARROW),
+    return canvas(width, 36, "Featured projects · All projects", [
+        text(1, 25, "Featured projects", 18, weight=650),
+        text(width - 21, 24, "All projects", 13, "muted", anchor="end"),
+        icon(width - 16, 12, 15, ARROW),
     ])
 
 
 def project(root, repo, count, mobile):
     name, logo, first, second = PROJECT_INFO[repo]
-    width, height = (360, 94) if mobile else (800, 89)
-    side, x, y = (39, 52, 30) if mobile else (46, 63, 38)
-    pad = 0 if logo == "jetbrains" else 4
-    logo_top = 17 if mobile else 21
+    width, height = (360, 85) if mobile else (800, 70)
+    side, x, y = (36, 49, 26) if mobile else (38, 53, 29)
+    pad = 0 if logo == "jetbrains" else 3
+    logo_top = 13 if mobile else 16
     parts = [
         image(root, logo, 1 - pad, logo_top - pad, side + 2 * pad, side + 2 * pad),
-        text(x, y, name, 16 if mobile else 18, weight=650),
+        text(x, y, name, 16, weight=650),
     ]
     if mobile:
-        parts.extend([text(x, 53, first, 14, "muted"), text(x, 73, second, 14, "muted")])
+        parts.extend([text(x, 48, first, 14, "muted"), text(x, 67, second, 14, "muted")])
     else:
-        parts.append(text(x, 62, f"{first} {second}", 15, "muted"))
+        parts.append(text(x, 51, f"{first} {second}", 14, "muted"))
     value = f"{count:,}"
-    size, baseline = (14, y) if mobile else (16, 50)
+    size, baseline = 14, y if mobile else 40
     digits_width = size * (.61 * len(str(count)) + .3 * value.count(","))
     parts.extend([
         icon(round(width - digits_width - 24), baseline - size + 1, size + 2, STAR, "star"),
@@ -143,17 +142,17 @@ def chart(days, mobile=False):
     offset = dates[0].weekday()
     columns = (offset + len(days) + 6) // 7
     if mobile:
-        width, height = 360, 296
-        left, top, row_step, cell, radius = 1, 102, 56, 5.5, 1.3
+        width, height = 360, 273
+        left, top, row_step, day_step, cell, radius = 1, 91, 54, 6.7, 5.5, 1.3
     else:
-        width, height = 800, 376
-        left, top, row_step, cell, radius = 165, 61, 98, 9.5, 2.3
+        width, height = 800, 306
+        left, top, row_step, day_step, cell, radius = 195, 44, 82, 10.4, 8.5, 2
     step = (width - left) / columns
     end = dates[-1]
     caption = f"Past year · {MONTHS[end.month - 1]} {end.day}, {end.year}"
     parts = [
-        text(1, 31, "Daily activity", 20 if mobile else 22, weight=650),
-        text(width - 1, 30, caption, 13 if mobile else 14, "muted", anchor="end"),
+        text(1, 22, "Daily activity", 18, weight=650),
+        text(width - 1, 21, caption, 13, "muted", anchor="end"),
     ]
     light, dark = [], []
     for row, (key, name, levels, colors, night_colors, shape) in enumerate(ROWS):
@@ -161,19 +160,20 @@ def chart(days, mobile=False):
             for level, color in enumerate(palette.split(), 1):
                 rules.append(f".r{row}l{level}{{fill:#{color}}}")
         y = top + row * row_step
-        x, baseline = ((1, 117, 244)[row], 59) if mobile else (1, y + 31)
+        x, baseline = ((1, 117, 244)[row], 48) if mobile else (1, y + 40)
+        total = f"{sum(d[key] for d in days):,}"
         parts.extend([
-            icon(x, baseline - 14, 17 if mobile else 19, shape, key),
-            text(x + (21 if mobile else 25), baseline, name, 14 if mobile else 16, "body"),
-            text(x, baseline + (27 if mobile else 32), f"{sum(d[key] for d in days):,}",
-                 23 if mobile else 26, "count", 650),
+            icon(x, baseline - 13, 17, shape, key),
+            text(x + 22, baseline, name, 14, "body"),
+            text(x, baseline + 26, total, 21, "count", 650) if mobile else
+            text(left - 22, baseline + 1, total, 18, "count", 650, "end"),
         ])
         for index, day in enumerate(days):
             week, weekday = divmod(index + offset, 7)
             level = bisect_right(levels, day[key])
             fill = f"r{row}l{level}" if level else "empty"
             x = left + week * step
-            cy = y + weekday * (6.7 if mobile else 12)
+            cy = y + weekday * day_step
             parts.append(f'<rect class="{fill}" x="{x:.2f}" y="{cy:.1f}" '
                          f'width="{cell}" height="{cell}" rx="{radius}"/>')
 
@@ -181,7 +181,6 @@ def chart(days, mobile=False):
     for index in starts[::2 if mobile else 1]:
         week = (index + offset) // 7
         x = min(round(left + week * step), width - 25)
-        parts.append(text(x, height - 13, MONTHS[dates[index].month - 1],
-                          12 if mobile else 13, "muted"))
+        parts.append(text(x, height - 7, MONTHS[dates[index].month - 1], 12, "muted"))
     palette = "".join(light) + "@media(prefers-color-scheme:dark){" + "".join(dark) + "}"
     return canvas(width, height, "Daily activity · " + caption, parts, palette)
