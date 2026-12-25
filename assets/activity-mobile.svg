@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 131" role="img">
+<title>Commits, merged pull requests and issue replies over the past 30 days</title>
+<style>text{font:14px sans-serif;fill:#414852}.count{font-size:20px;font-weight:600}.date{font-size:13px;fill:#656b75}.empty{fill:#eff1f4}@media(prefers-color-scheme:dark){text{fill:#e6edf3}.date{fill:#acb6c1}.empty{fill:#30363d}}</style>
+<circle cx="6" cy="12" r="5" fill="#209858"/>
+<text x="19" y="18">Commits</text>
+<text class="count" x="1" y="44" text-anchor="start">647</text>
+<rect x="1" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="13" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="25" y="59" width="10" height="10" rx="2" class="empty"/>
+<rect x="37" y="59" width="10" height="10" rx="2" fill="#e0f5e9"/>
+<rect x="49" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="61" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="73" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="85" y="59" width="10" height="10" rx="2" fill="#b5ebce"/>
+<rect x="97" y="59" width="10" height="10" rx="2" fill="#b5ebce"/>
+<rect x="109" y="59" width="10" height="10" rx="2" fill="#209858"/>
+<rect x="121" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="133" y="59" width="10" height="10" rx="2" class="empty"/>
+<rect x="145" y="59" width="10" height="10" rx="2" fill="#b5ebce"/>
+<rect x="157" y="59" width="10" height="10" rx="2" class="empty"/>
+<rect x="169" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="181" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="193" y="59" width="10" height="10" rx="2" fill="#117444"/>
+<rect x="205" y="59" width="10" height="10" rx="2" fill="#209858"/>
+<rect x="217" y="59" width="10" height="10" rx="2" fill="#77d6a1"/>
+<rect x="229" y="59" width="10" height="10" rx="2" fill="#209858"/>
+<rect x="241" y="59" width="10" height="10" rx="2" fill="#117444"/>
+<rect x="253" y="59" width="10" height="10" rx="2" fill="#117444"/>
+<rect x="265" y="59" width="10" height="10" rx="2" fill="#40bc78"/>
+<rect x="277" y="59" width="10" height="10" rx="2" fill="#b5ebce"/>
+<rect x="289" y="59" width="10" height="10" rx="2" fill="#40bc78"/>
+<rect x="301" y="59" width="10" height="10" rx="2" fill="#40bc78"/>
+<rect x="313" y="59" width="10" height="10" rx="2" fill="#40bc78"/>
+<rect x="325" y="59" width="10" height="10" rx="2" fill="#e0f5e9"/>
+<rect x="337" y="59" width="10" height="10" rx="2" fill="#b5ebce"/>
+<rect x="349" y="59" width="10" height="10" rx="2" fill="#e0f5e9"/>
+<circle cx="127" cy="12" r="5" fill="#925be0"/>
+<text x="140" y="18">PRs merged</text>
+<text class="count" x="122" y="44" text-anchor="start">148</text>
+<rect x="1" y="75" width="10" height="10" rx="2" fill="#925be0"/>
+<rect x="13" y="75" width="10" height="10" rx="2" fill="#e1d4fc"/>
+<rect x="25" y="75" width="10" height="10" rx="2" class="empty"/>
+<rect x="37" y="75" width="10" height="10" rx="2" fill="#e1d4fc"/>
+<rect x="49" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="61" y="75" width="10" height="10" rx="2" fill="#925be0"/>
+<rect x="73" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="85" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="97" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="109" y="75" width="10" height="10" rx="2" fill="#743fc2"/>
+<rect x="121" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="133" y="75" width="10" height="10" rx="2" class="empty"/>
+<rect x="145" y="75" width="10" height="10" rx="2" fill="#e1d4fc"/>
+<rect x="157" y="75" width="10" height="10" rx="2" class="empty"/>
+<rect x="169" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="181" y="75" width="10" height="10" rx="2" fill="#ac85ef"/>
+<rect x="193" y="75" width="10" height="10" rx="2" fill="#743fc2"/>
+<rect x="205" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="217" y="75" width="10" height="10" rx="2" fill="#e1d4fc"/>
+<rect x="229" y="75" width="10" height="10" rx="2" fill="#743fc2"/>
+<rect x="241" y="75" width="10" height="10" rx="2" fill="#925be0"/>
+<rect x="253" y="75" width="10" height="10" rx="2" fill="#925be0"/>
+<rect x="265" y="75" width="10" height="10" rx="2" fill="#c4aafa"/>
+<rect x="277" y="75" width="10" height="10" rx="2" fill="#e1d4fc"/>
+<rect x="289" y="75" width="10" height="10" rx="2" fill="#ac85ef"/>
+<rect x="301" y="75" width="10" height="10" rx="2" fill="#ac85ef"/>
+<rect x="313" y="75" width="10" height="10" rx="2" fill="#e1d4fc"/>
+<rect x="325" y="75" width="10" height="10" rx="2" class="empty"/>
+<rect x="337" y="75" width="10" height="10" rx="2" fill="#eee9fe"/>
+<rect x="349" y="75" width="10" height="10" rx="2" class="empty"/>
+<circle cx="248" cy="12" r="5" fill="#f78138"/>
+<text x="261" y="18">Issue replies</text>
+<text class="count" x="243" y="44" text-anchor="start">46</text>
+<rect x="1" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="13" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="25" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="37" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="49" y="91" width="10" height="10" rx="2" fill="#ffbf84"/>
+<rect x="61" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="73" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="85" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="97" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="109" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="121" y="91" width="10" height="10" rx="2" fill="#ffdcba"/>
+<rect x="133" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="145" y="91" width="10" height="10" rx="2" fill="#ffebd9"/>
+<rect x="157" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="169" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="181" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="193" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="205" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="217" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="229" y="91" width="10" height="10" rx="2" fill="#f78138"/>
+<rect x="241" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="253" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="265" y="91" width="10" height="10" rx="2" fill="#da5d19"/>
+<rect x="277" y="91" width="10" height="10" rx="2" class="empty"/>
+<rect x="289" y="91" width="10" height="10" rx="2" fill="#f78138"/>
+<rect x="301" y="91" width="10" height="10" rx="2" fill="#f78138"/>
+<rect x="313" y="91" width="10" height="10" rx="2" fill="#ffdcba"/>
+<rect x="325" y="91" width="10" height="10" rx="2" fill="#ffdcba"/>
+<rect x="337" y="91" width="10" height="10" rx="2" fill="#da5d19"/>
+<rect x="349" y="91" width="10" height="10" rx="2" fill="#ffebd9"/>
+<text class="date" x="21" y="123" text-anchor="middle">11/26</text>
+<text class="date" x="126" y="123" text-anchor="middle">12/06</text>
+<text class="date" x="246" y="123" text-anchor="middle">12/16</text>
+<text class="date" x="339" y="123" text-anchor="middle">12/25</text>
+</svg>

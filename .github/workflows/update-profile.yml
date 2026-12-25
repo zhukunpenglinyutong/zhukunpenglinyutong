@@ -1,0 +1,40 @@
+name: Update GitHub profile
+
+on:
+  schedule:
+    # 00:37 in Beijing, after the previous calendar day has ended.
+    - cron: '37 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+  issues: read
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch && github.repository == 'zhukunpenglinyutong/zhukunpenglinyutong'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Run offline tests
+        run: python3 -m unittest discover -s tests
+      - name: Refresh public activity and stars
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.update_profile
+      - name: Commit the new snapshot
+        run: |
+          git add -- README.md assets/activity.svg assets/activity-mobile.svg profile-preview.html
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update public GitHub activity and stars"
+          git push
