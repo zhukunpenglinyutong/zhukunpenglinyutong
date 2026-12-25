@@ -53,7 +53,11 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(len(set(sources)), 12)
         for source in sources:
             svg = ET.parse(self.root / source)
-            self.assertIn("prefers-color-scheme:dark", svg.find("{*}style").text)
+            style = svg.find("{*}style").text
+            self.assertIn("prefers-color-scheme:dark", style)
+            # Let the page show through on both standard and dimmed GitHub themes.
+            self.assertIsNone(svg.find('.//*[@class="paper"]'), source)
+            self.assertNotRegex(style, r"background(?:-color)?\s*:", source)
         html = (self.root / "profile-preview.html").read_text()
         self.assertNotIn("data-range", html)
         for view in (html, readme):
