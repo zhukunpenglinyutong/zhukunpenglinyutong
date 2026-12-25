@@ -11,16 +11,16 @@ Personal blog · [mossx.ai](https://mossx.ai)
 
 <picture>
   <source media="(max-width: 620px)" srcset="assets/activity-mobile.svg">
-  <img src="assets/activity.svg" alt="647 commits, 148 PRs merged, 46 issue replies">
+  <img src="assets/activity.svg" alt="648 commits, 148 PRs merged, 47 issue replies">
 </picture>
 
 <details>
 <summary>More ranges and notes</summary>
 
-- **7 days** · 91 commits, 20 PRs merged, 26 issue replies
-- **90 days** · 1,355 commits, 527 PRs merged, 54 issue replies
-- **180 days** · 2,838 commits, 945 PRs merged, 93 issue replies
-- **1 year** · 4,133 commits, 1,388 PRs merged, 506 issue replies
+- **7 days** · 92 commits, 20 PRs merged, 27 issue replies
+- **90 days** · 1,356 commits, 527 PRs merged, 55 issue replies
+- **180 days** · 2,839 commits, 945 PRs merged, 94 issue replies
+- **1 year** · 4,134 commits, 1,388 PRs merged, 507 issue replies
 
 I count commits I authored on public default branches and pull requests I merged. Multiple replies to the same issue count once per day. Days follow Beijing time (UTC+8).
 

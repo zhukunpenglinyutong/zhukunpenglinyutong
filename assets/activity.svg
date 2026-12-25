@@ -3,7 +3,7 @@
 <style>text{font:14px sans-serif;fill:#414852}.count{font-size:20px;font-weight:600}.date{font-size:13px;fill:#656b75}.empty{fill:#eff1f4}@media(prefers-color-scheme:dark){text{fill:#e6edf3}.date{fill:#acb6c1}.empty{fill:#30363d}}</style>
 <circle cx="8" cy="15" r="5" fill="#209858"/>
 <text x="21" y="21">Commits</text>
-<text class="count" x="155" y="22" text-anchor="end">647</text>
+<text class="count" x="155" y="22" text-anchor="end">648</text>
 <rect x="173" y="7" width="16" height="16" rx="4" fill="#77d6a1"/>
 <rect x="194" y="7" width="16" height="16" rx="4" fill="#77d6a1"/>
 <rect x="215" y="7" width="16" height="16" rx="4" class="empty"/>
@@ -69,7 +69,7 @@
 <rect x="782" y="43" width="16" height="16" rx="4" class="empty"/>
 <circle cx="8" cy="87" r="5" fill="#f78138"/>
 <text x="21" y="93">Issue replies</text>
-<text class="count" x="155" y="94" text-anchor="end">46</text>
+<text class="count" x="155" y="94" text-anchor="end">47</text>
 <rect x="173" y="79" width="16" height="16" rx="4" class="empty"/>
 <rect x="194" y="79" width="16" height="16" rx="4" class="empty"/>
 <rect x="215" y="79" width="16" height="16" rx="4" class="empty"/>
@@ -99,7 +99,7 @@
 <rect x="719" y="79" width="16" height="16" rx="4" fill="#ffdcba"/>
 <rect x="740" y="79" width="16" height="16" rx="4" fill="#ffdcba"/>
 <rect x="761" y="79" width="16" height="16" rx="4" fill="#da5d19"/>
-<rect x="782" y="79" width="16" height="16" rx="4" fill="#ffebd9"/>
+<rect x="782" y="79" width="16" height="16" rx="4" fill="#ffdcba"/>
 <text class="date" x="181" y="123" text-anchor="middle">11/26</text>
 <text class="date" x="286" y="123" text-anchor="middle">12/01</text>
 <text class="date" x="391" y="123" text-anchor="middle">12/06</text>
