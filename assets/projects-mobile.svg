@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-6 0 372 50" role="img">
+<title>Featured projects · All projects</title>
+<style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+font-variant-numeric:tabular-nums;fill:#1d2025}
+.paper{fill:#fff}.body{fill:#42474f}.muted{fill:#626974}.line{stroke:#e1e5ea}
+.empty{fill:#eff1f4}.link{stroke:#626974}.star{stroke:#df9c20}
+.commits{stroke:#218957}.prs{stroke:#8252c9}.issues{stroke:#d26529}
+@media(prefers-color-scheme:dark){
+svg{fill:#f0f3f6}.paper{fill:#0d1117}.body{fill:#d4dbe3}.muted{fill:#acb6c1}.line{stroke:#30363d}
+.empty{fill:#242c36}.link{stroke:#acb6c1}
+.commits{stroke:#51d091}.prs{stroke:#b99af9}.issues{stroke:#ff9c63}}</style>
+<path class="paper" d="M-6 0H366V50H-6Z"/>
+<text class="ink" x="1" y="35" font-size="20" font-weight="650" text-anchor="start">Featured projects</text>
+<text class="muted" x="338" y="34" font-size="14" font-weight="400" text-anchor="end">All projects</text>
+<g class="link" transform="translate(344 21) scale(0.6667)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 19 19 5M6 5h13v13"/></g>
+</svg>

@@ -73,7 +73,7 @@
       margin: 0 auto;
       padding: 42px 0 20px;
     }
-    .intro, .section-heading, .metric, .picker, .all, .stars {
+    .intro, .section-heading, .picker, .all, .stars {
       display: flex;
       align-items: center;
     }
@@ -114,11 +114,11 @@
     .activity { margin: 34px 0; }
     .section-heading { min-height: 34px; }
     h2 { font-size: 21px; font-weight: 660; line-height: 1.4; letter-spacing: -.015em; }
-    .activity-title { display: flex; align-items: center; }
+    .activity-title { display: flex; align-items: center; width: 100%; }
     .snapshot {
       color: var(--muted);
       font-size: 13px;
-      margin-left: 6px;
+      margin-left: auto;
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
     }
@@ -190,52 +190,37 @@
       color: var(--muted);
       padding: 7px 0;
     }
-    .ranges {
-      display: flex;
-      align-items: center;
-      gap: 3px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .ranges button {
-      padding: 7px 12px;
-      line-height: 20px;
-      border-radius: 8px;
-      white-space: nowrap;
-    }
-    .ranges button[aria-pressed="true"] {
-      color: var(--ink);
-      background: var(--blank);
-      font-weight: 600;
-    }
-    @media (hover:hover) {
-      .ranges button:hover { color: var(--ink); background: var(--wash); }
-    }
     .graph {
-      --row: 26px;
-      --space: 10px;
+      --row: 82px;
+      --space: 16px;
       display: grid;
-      grid-template-columns: 162px minmax(0, 1fr);
-      gap: 30px;
-      margin-top: 24px;
+      grid-template-columns: 142px minmax(0, 1fr);
+      gap: 22px;
+      margin-top: 22px;
       font-variant-numeric: tabular-nums;
     }
-    .graph.weeks { --row: 82px; --space: 16px; }
     .metrics, .grid {
       display: grid;
       grid-template-rows: repeat(3, var(--row));
       row-gap: var(--space);
       align-items: center;
     }
-    .metric { font-size: 14px; color: var(--body); gap: 9px; line-height: 1.2; white-space: nowrap; }
+    .metric {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      font-size: 15px;
+      color: var(--body);
+      gap: 6px;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
     .metric strong {
-      font-size: 19px;
-      font-weight: 630;
-      margin-left: auto;
+      grid-column: 1/-1;
+      font-size: 25px;
+      font-weight: 650;
       color: var(--ink);
     }
-    .weeks .metric { display:grid; grid-template-columns:auto 1fr; gap:6px; }
-    .weeks .metric strong { grid-column:1/-1; margin:0; font-size:23px; }
     .metric .icon { width: 19px; height: 19px; stroke-width: 2; }
     .metric:nth-child(1) .icon { color: var(--green); }
     .metric:nth-child(2) .icon { color: var(--violet); }
@@ -257,21 +242,12 @@
       justify-items: center;
     }
     .tile {
-      width: 81%;
-      aspect-ratio: 1;
-      max-height: var(--row);
-      border-radius: 4px;
+      width: calc(100% - 2.5px);
+      height: calc(100% - 2.5px);
+      border-radius: 2.5px;
       background: var(--blank);
     }
-    .weeks .tile, .week .tile {
-      aspect-ratio: auto;
-      width: calc(100% - 3px);
-      height: calc(100% - 2px);
-      border-radius: 3px;
-    }
-    .week .tile { width: calc(100% - 8px); height: min(21px, 90%); }
-    .tile.active { outline: 1.5px solid var(--ink); outline-offset: 1px; }
-    .weeks .tile.active { outline-offset: 0; }
+    .tile.active { outline: 1.5px solid var(--ink); }
     .date-line { margin-top: 9px; min-height: 34px; }
     .axis {
       display: grid;
@@ -280,10 +256,7 @@
       color: var(--muted);
       line-height: 20px;
     }
-    .axis span { white-space: nowrap; justify-self: center; }
-    .axis span:first-child { justify-self: start; }
-    .axis span:last-child { justify-self: end; }
-    .week .axis span { justify-self: center; }
+    .axis span { white-space: nowrap; justify-self: start; }
     .hover-date { text-align: center; font-size: 13px; line-height: 20px; font-weight: 580; }
     .all { gap: 4px; min-height: 34px; }
     ol { list-style: none; padding: 0; margin-top: 6px; }
@@ -329,11 +302,10 @@
       .intro { padding-bottom: 28px; }
       h1 { font-size: 31px; }
       .intro p { font-size: 15px; }
-      .graph { grid-template-columns: 151px minmax(0, 1fr); gap: 18px; --space: 6px; }
-      .tile { border-radius: 3px; }
+      .graph { grid-template-columns: 133px minmax(0, 1fr); gap: 14px; --space: 14px; --row: 70px; }
+      .tile { border-radius: 2px; width: calc(100% - 2px); height: calc(100% - 2px); }
       .activity { margin: 30px 0 26px; }
-      .ranges button { padding-inline: 8px; }
-      .snapshot { margin-left: 2px; font-size: 12px; }
+      .snapshot { font-size: 12px; }
     }
     @media (max-width: 620px) {
       .page { width: calc(100% - 40px); padding: 24px 0 12px; }
@@ -344,12 +316,12 @@
       .section-heading { min-height: 36px; }
       h2 { font-size: 19px; }
       .activity { margin: 23px 0 15px; }
-      .graph { --row: clamp(11px, 2.8vw, 16px); --space: 5px; grid-template-columns: 1fr; gap: 16px; margin-top: 19px; }
+      .graph { --row: clamp(39px, 11.5vw, 72px); --space: 10px; grid-template-columns: 1fr; gap: 16px; margin-top: 19px; }
       .metrics { grid-template-rows: auto; grid-template-columns: repeat(3, auto); justify-content: space-between; }
       .metric { display: grid; grid-template-columns: auto 1fr; font-size: 13px; gap: 5px; }
       .metric .icon { width: 16px; height: 16px; }
       .metric strong { grid-column: 1/-1; font-size: 22px; margin: 0; }
-      .tile { border-radius: 2.5px; }
+      .tile { width: calc(100% - 1.3px); height: calc(100% - 1.3px); border-radius: 1.4px; }
       .project { gap: 12px; padding: 17px 0; grid-template-columns: 38px auto; }
       .project-text { display: contents; }
       .project-name { font-size: 16px; grid-column: 2; padding-right: 68px; overflow-wrap: anywhere; }
@@ -390,17 +362,6 @@
       .info-button { width: 31px; }
     }
     @media (max-width: 700px) {
-      .snapshot { margin-left: auto; }
-      .activity .section-heading { flex-direction:column; align-items:stretch; gap: 8px; }
-      .ranges { justify-content: space-between; gap: 1px; font-size: 13px; }
-      .ranges button { padding-inline: 0; flex: 1 0 auto; }
-      .graph.weeks { --row: 68px; --space: 12px; }
-      .graph.week { --row: 16px; }
-      .weeks .metric { gap: 5px; }
-      .weeks .metric strong { font-size: 22px; }
-      .weeks .tile { width: calc(100% - 1.5px); border-radius: 1.5px; }
-      .week .tile { width: calc(100% - 5px); }
-      .tile.active { outline-offset: 0; }
       .axis { font-size: 11px; }
       .date-line { min-height: 40px; }
       .info { top: 38px; }
@@ -411,10 +372,10 @@
       .step { width: 36px; }
     }
     @media (max-width: 370px) {
-      .ranges { font-size: 12px; }
+      .snapshot { font-size: 11px; }
+      .activity-title h2 { font-size: 17px; }
       .picker {font-size:12px;}
     }
-    @media (pointer: coarse) { .ranges button { min-height: 41px; } }
     @media (prefers-color-scheme: dark) {
       :root {
         --paper: #18191c;
@@ -465,19 +426,12 @@
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.5V16m0-8v.2"/></svg>
             </button>
             <div class="info" id="info" hidden>
-              <p>Each square is one day. Darker shades mean more activity. For longer ranges, each column runs from Monday to Sunday. Select a day to see its counts, then select it again to see the totals.</p>
+              <p>Each square is one day. Each column runs from Monday to Sunday. Stronger colors mean more activity. Select a day to see its counts, then select it again to see the totals.</p>
               <p>I count commits I authored on public default branches and pull requests I merged. Multiple replies to the same issue count once per day.</p>
               <p>Days follow Beijing time (UTC+8).</p>
               <p>Profile design inspired by <a href="https://github.com/canisminor1990/canisminor1990" target="_blank" rel="noopener">@canisminor1990’s GitHub profile</a>.</p>
             </div>
-            <span class="snapshot">As of <time id="snapshot-date"></time></span>
-          </div>
-          <div class="ranges" role="group" aria-label="Activity period">
-            <button type="button" data-range="7" aria-pressed="false">7 days</button>
-            <button type="button" data-range="30" aria-pressed="true">30 days</button>
-            <button type="button" data-range="90" aria-pressed="false">90 days</button>
-            <button type="button" data-range="180" aria-pressed="false">180 days</button>
-            <button type="button" data-range="365" aria-pressed="false">1 year</button>
+            <span class="snapshot">Past year · <time id="snapshot-date"></time></span>
           </div>
         </div>
         <div class="graph">
@@ -496,7 +450,7 @@
             </div>
           </div>
           <div>
-            <div class="grid" role="slider" aria-label="Daily activity. Use the left and right arrow keys to change the date." aria-valuemin="0" aria-valuemax="30" tabindex="0"></div>
+            <div class="grid" role="slider" aria-label="Daily activity. Use the left and right arrow keys to change the date." aria-valuemin="0" aria-valuemax="365" tabindex="0"></div>
             <div class="date-line">
               <div class="axis" aria-hidden="true"></div>
               <div class="hover-date" aria-hidden="true" hidden></div>
@@ -957,43 +911,25 @@
     const prev = find('#prev');
     const next = find('#next');
     const graph = find('.graph');
-    const ranges = Array.from(find('.ranges').children);
     const hoverDate = find('.hover-date');
     const darkQuery = matchMedia('(prefers-color-scheme: dark)');
     const formatDay = new Intl.DateTimeFormat('en-US', {year:'numeric',month:'short',day:'numeric',weekday:'short',timeZone:'UTC'});
-    const label = index => formatDay.format(new Date(visible[index].date));
-    const shortDate = index => visible[index].date.slice(5).replace('-', '/');
+    const label = index => formatDay.format(new Date(days[index].date));
     const totals = {};
-    let visible, last, columns, rows, offset, rangeName;
+    const last = days.length - 1;
+    const rows = 7;
+    const offset = (new Date(days[0].date).getUTCDay() + 6) % 7;
+    const columns = Math.ceil((offset + days.length) / rows);
     let selected = -1;
     let current = -1;
     let bands = [];
 
-    function setRange(button) {
-      for (const choice of ranges) choice.setAttribute('aria-pressed', choice === button);
-      rangeName = button.textContent;
-      const count = Number(button.dataset.range);
-      visible = days.slice(-count);
-      last = visible.length - 1;
-      for (const {key} of metrics) totals[key] = visible.reduce((sum, day) => sum + day[key], 0);
-      // Long periods use Monday-first columns. The empty slots belong to adjacent weeks.
-      rows = count > 30 ? 7 : 1;
-      offset = rows === 1 ? 0 : (new Date(visible[0].date).getUTCDay() + 6) % 7;
-      columns = Math.ceil((offset + visible.length) / rows);
-      graph.classList.toggle('weeks', rows === 7);
-      graph.classList.toggle('week', count === 7);
-      graph.style.setProperty('--columns', columns);
-      graph.style.setProperty('--rows', rows);
-      grid.setAttribute('aria-valuemax', visible.length);
-      grid.setAttribute('aria-label', rangeName + ' of activity. Use the left and right arrow keys to change the date.');
-      picker.replaceChildren(new Option(rangeName + ' in total', '-1'));
-      const options = document.createDocumentFragment();
-      for (let i = last; i >= 0; i--) options.append(new Option(label(i), i));
-      picker.append(options);
-      paintCalendar();
-      drawAxis();
-      choose(-1);
-    }
+    for (const {key} of metrics) totals[key] = days.reduce((sum, day) => sum + day[key], 0);
+    graph.style.setProperty('--columns', columns);
+    graph.style.setProperty('--rows', rows);
+    grid.setAttribute('aria-valuemax', days.length);
+    picker.append(new Option('Past year', '-1'));
+    for (let i = last; i >= 0; i--) picker.append(new Option(label(i), i));
 
     function paintCalendar() {
       const styles = getComputedStyle(document.documentElement);
@@ -1002,13 +938,13 @@
         const band = document.createElement('div');
         band.className = 'band';
         band.setAttribute('aria-hidden', 'true');
-        for (let slot = 0; slot < visible.length + offset; slot++) {
+        for (let slot = 0; slot < days.length + offset; slot++) {
           const index = slot - offset;
           const tile = document.createElement('span');
           if (index >= 0) {
             tile.className = 'tile';
             tile.dataset.day = index;
-            const level = levels.filter(min => visible[index][key] >= min).length;
+            const level = levels.filter(min => days[index][key] >= min).length;
             if (level) tile.style.backgroundColor = colors[level - 1];
           }
           band.append(tile);
@@ -1018,21 +954,26 @@
       grid.replaceChildren(...bands);
     }
     function drawAxis() {
-      const compact = grid.clientWidth < 460;
-      const markers = compact && columns !== 7 ? 4 : 7;
       axis.replaceChildren();
-      for (let i = 0; i < markers; i++) {
-        const col = columns === 30 ? Math.min(29, i * (compact ? 10 : 5)) : Math.round(i * (columns - 1) / (markers - 1));
-        const day = i === markers - 1 ? last : Math.max(0, col * rows - offset);
+      const stride = grid.clientWidth < 460 ? 2 : 1;
+      const month = new Intl.DateTimeFormat('en-US', {month: 'short', timeZone: 'UTC'});
+      let tickIndex = 0;
+      days.forEach(({date}, i) => {
+        if (!date.endsWith('-01') || tickIndex++ % stride) return;
+        const col = Math.floor((i + offset) / rows);
         const tick = document.createElement('span');
-        tick.textContent = shortDate(day);
-        tick.style.gridColumn = col + 1;
+        tick.textContent = month.format(new Date(date));
+        tick.style.gridColumn = String(col + 1);
+        if (col >= columns - 3) {
+          tick.style.gridColumn = (col + 1) + ' / -1';
+          tick.style.justifySelf = 'end';
+        }
         axis.append(tick);
-      }
+      });
     }
 
     function display(index) {
-      const data = visible[index] ?? totals;
+      const data = days[index] ?? totals;
       for (const {key} of metrics) find('#' + key).textContent = data[key].toLocaleString('en-US');
       for (const band of bands) {
         if (current >= 0) band.children[current + offset]?.classList.remove('active');
@@ -1047,34 +988,28 @@
     function choose(index) {
       selected = Math.max(-1, Math.min(last, index));
       if (selected < 0 && find('.picker').contains(document.activeElement)) {
-        ranges.find(choice => choice.getAttribute('aria-pressed') === 'true').focus({preventScroll:true});
+        grid.focus({preventScroll:true});
       }
       if ((document.activeElement === prev && selected === 0) ||
           (document.activeElement === next && selected === last)) picker.focus({preventScroll:true});
       prev.disabled = selected === 0;
       next.disabled = selected === last;
       picker.value = String(selected);
-      const period = selected < 0 ? rangeName : label(selected);
+      const period = selected < 0 ? 'Past year' : label(selected);
       find('#period').textContent = period;
       display(selected);
-      const {commits, prs, issues} = visible[selected] ?? totals;
+      const {commits, prs, issues} = days[selected] ?? totals;
       const summary = period + '. Commits: ' + commits + '. PRs merged: ' + prs + '. Issue replies: ' + issues + '.';
       grid.setAttribute('aria-valuenow', selected + 1);
       grid.setAttribute('aria-valuetext', summary);
       find('#readout').textContent = summary;
     }
-    for (const button of ranges) button.onclick = () => setRange(button);
     picker.onchange = () => choose(Number(picker.value));
     back.onclick = () => choose(-1);
     prev.onclick = () => choose(selected - 1);
     next.onclick = () => choose(selected + 1);
 
     function dayAt(event) {
-      if (rows === 1) {
-        const bounds = grid.getBoundingClientRect();
-        const index = Math.floor((event.clientX - bounds.left) * columns / bounds.width);
-        return index >= 0 && index <= last ? index : -1;
-      }
       for (const band of bands) {
         const box = band.getBoundingClientRect();
         if (event.clientY < box.top || event.clientY >= box.bottom) continue;
@@ -1130,7 +1065,8 @@
     document.addEventListener('focusin', event => {
       if (!event.target.closest('.activity-title')) showInfo(false);
     });
-    setRange(find('.ranges [aria-pressed="true"]'));
+    paintCalendar();
+    choose(-1);
     darkQuery.addEventListener('change', () => { paintCalendar(); display(selected); });
     new ResizeObserver(drawAxis).observe(grid);
   </script>
