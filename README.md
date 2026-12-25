@@ -9,7 +9,7 @@
 <p>
 <picture>
   <source media="(max-width: 620px)" srcset="assets/activity-mobile.svg">
-  <img width="100%" align="top" src="assets/activity.svg" alt="Daily activity over the past year, 2025-12-26 to 2026-12-25. 4,135 commits, 1,388 PRs merged, 507 issue replies.">
+  <img width="100%" align="top" src="assets/activity.svg" alt="Daily activity over the past year, 2025-12-26 to 2026-12-25. 4,136 commits, 1,388 PRs merged, 507 issue replies.">
 </picture>
 </p>
 
